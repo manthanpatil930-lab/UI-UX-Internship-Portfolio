@@ -1,3 +1,5 @@
 ## User Persona Preview
 
-![User Persona](cover.png)
+Here is my User Persona design created using Figma.
+
+![User Persona Design](./cover.png)
